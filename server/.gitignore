@@ -1,0 +1,11 @@
+node_modules/
+.env
+uploads/*
+!uploads/.gitkeep
+
+# Environment files
+.env.*
+!.env.example
+
+# Build and coverage output
+coverage/
