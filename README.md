@@ -206,6 +206,6 @@ There are several improvements I would like to make:
 
 I would also focus on security, audit logs and document-retention policies before using the application in a real accounts department.
 
-## Demo
+## Demo video link
 
-To be added — I plan to include a 3–5 minute walkthrough demonstrating invoice upload, AI extraction, validation, duplicate detection and the approval/rejection workflow.
+https://drive.google.com/file/d/1yP7e42zMfV4chF58voKnShkiZdRYrQQ0/view?usp=sharing
